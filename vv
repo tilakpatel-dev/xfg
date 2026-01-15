@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Blank HTML Game</title>
+    <style>
+        /* CSS styles go here */
+        canvas {
+            border: 1px solid black;
+            display: block;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="gameCanvas" width="480" height="270"></canvas>
+
+    <script>
+        // JavaScript game logic goes here
+        var canvas = document.getElementById("gameCanvas");
+        var ctx = canvas.getContext("2d");
+
+        // Example: Draw a red rectangle
+        ctx.fillStyle = "red";
+        ctx.fillRect(10, 10, 30, 30); 
+        
+        // You would add your game loop, input handling, etc., here (see W3Schools for examples)
+    </script>
+</body>
+</html>
